@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnn-regressor"
+version = "1.0.0"
+description = "Variational quantum neural network (QNN) regressor: exact statevector simulator, angle encoding, parameter-shift gradients, Adam - pure Python stdlib, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AtillAI", email = "mahdi.pourabdollah@atillai.ir" }]
+keywords = ["quantum-machine-learning", "qnn", "variational-quantum-circuit", "regression", "parameter-shift"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+qnn-regressor = "qnn_regressor.cli:main"
+
+[project.urls]
+Homepage = "https://atillai.ir"
+Repository = "https://github.com/AtillaAiGroup/QNNRegressorfor-Predictive-Analysis-of-Target-Variable"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
