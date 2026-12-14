@@ -19,6 +19,11 @@ against a from-scratch ridge regression baseline.
 > dependencies. For production tabular regression today, classical models are
 > faster and usually stronger; see [Limitations](#limitations).
 
+
+![Measured results — QNN test R² versus ridge on seeded synthetic datasets](docs/assets/results.svg)
+
+![QNN architecture — variational circuit with angle encoding, CNOT ring and mean-Z readout](docs/assets/architecture.svg)
+
 ---
 
 ## ✨ Highlights
